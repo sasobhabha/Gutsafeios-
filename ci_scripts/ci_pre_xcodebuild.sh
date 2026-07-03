@@ -8,7 +8,10 @@ if [ -z "$CERT_PASSWORD" ]; then
 fi
 
 echo "Decrypting client certificate..."
-openssl enc -aes-256-cbc -d -in "$CI_WORKSPACE/GutsafeIOS/client.p12.enc" -out "$CI_WORKSPACE/GutsafeIOS/client.p12" -pass pass:"$CERT_PASSWORD" -pbkdf2
+REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+echo "Repository root resolved to: $REPO_ROOT"
+
+openssl enc -aes-256-cbc -d -in "$REPO_ROOT/GutsafeIOS/client.p12.enc" -out "$REPO_ROOT/GutsafeIOS/client.p12" -pass pass:"$CERT_PASSWORD" -pbkdf2
 
 echo "Success! client.p12 has been decrypted at:"
-ls -la "$CI_WORKSPACE/GutsafeIOS/client.p12"
+ls -la "$REPO_ROOT/GutsafeIOS/client.p12"
