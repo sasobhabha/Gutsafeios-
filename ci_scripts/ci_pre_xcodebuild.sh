@@ -1,17 +1,14 @@
 #!/bin/sh
 set -e
 
-if [ -z "$CLIENT_CERT_BASE64" ]; then
-    echo "ERROR: CLIENT_CERT_BASE64 environment variable is empty or not set."
+if [ -z "$CERT_PASSWORD" ]; then
+    echo "ERROR: CERT_PASSWORD environment variable is empty or not set."
     echo "Please configure it in App Store Connect > Xcode Cloud > Settings > Environment."
     exit 1
 fi
 
-echo "Decoding client certificate from Xcode Cloud secrets..."
-echo "$CLIENT_CERT_BASE64" > /tmp/cert.b64
+echo "Decrypting client certificate..."
+openssl enc -aes-256-cbc -d -in "$CI_WORKSPACE/GutsafeIOS/client.p12.enc" -out "$CI_WORKSPACE/GutsafeIOS/client.p12" -pass pass:"$CERT_PASSWORD" -pbkdf2
 
-# Use macOS base64 -D and output to the exact path Xcode expects
-base64 -D -i /tmp/cert.b64 -o "$CI_WORKSPACE/GutsafeIOS/client.p12"
-
-echo "Success! client.p12 has been created at:"
+echo "Success! client.p12 has been decrypted at:"
 ls -la "$CI_WORKSPACE/GutsafeIOS/client.p12"
