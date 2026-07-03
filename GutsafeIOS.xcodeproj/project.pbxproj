@@ -7,30 +7,32 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0484E024B4748C2B299C835C /* client.p12 in Resources */ = {isa = PBXBuildFile; fileRef = EB097EC2F1829667AC85AB1E /* client.p12 */; };
 		E10000000000000000000001 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* Color+Theme.swift */; };
 		E10000000000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* Models.swift */; };
 		E10000000000000000000003 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* APIClient.swift */; };
 		E10000000000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* ContentView.swift */; };
 		E10000000000000000000005 /* GutsafeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* GutsafeApp.swift */; };
-		E10000000000000000000006 /* Views/CameraScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* Views/CameraScannerView.swift */; };
-		E10000000000000000000007 /* Views/BarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* Views/BarcodeScannerView.swift */; };
-		E10000000000000000000008 /* Views/ProductResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* Views/ProductResultView.swift */; };
-		E10000000000000000000009 /* Views/AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* Views/AboutView.swift */; };
-		E1000000000000000000000A /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* Views/SettingsView.swift */; };
+		E10000000000000000000006 /* CameraScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* CameraScannerView.swift */; };
+		E10000000000000000000007 /* BarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* BarcodeScannerView.swift */; };
+		E10000000000000000000008 /* ProductResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* ProductResultView.swift */; };
+		E10000000000000000000009 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* AboutView.swift */; };
+		E1000000000000000000000A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* SettingsView.swift */; };
 		E1000000000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		EB097EC2F1829667AC85AB1E /* client.p12 */ = {isa = PBXFileReference; includeInIndex = 1; path = client.p12; sourceTree = "<group>"; };
 		F10000000000000000000001 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
 		F10000000000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		F10000000000000000000003 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 		F10000000000000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		F10000000000000000000005 /* GutsafeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GutsafeApp.swift; sourceTree = "<group>"; };
-		F10000000000000000000006 /* Views/CameraScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CameraScannerView.swift; sourceTree = "<group>"; };
-		F10000000000000000000007 /* Views/BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BarcodeScannerView.swift; sourceTree = "<group>"; };
-		F10000000000000000000008 /* Views/ProductResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ProductResultView.swift; sourceTree = "<group>"; };
-		F10000000000000000000009 /* Views/AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AboutView.swift; sourceTree = "<group>"; };
-		F1000000000000000000000A /* Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		F10000000000000000000006 /* CameraScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/CameraScannerView.swift; sourceTree = "<group>"; };
+		F10000000000000000000007 /* BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BarcodeScannerView.swift; sourceTree = "<group>"; };
+		F10000000000000000000008 /* ProductResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ProductResultView.swift; sourceTree = "<group>"; };
+		F10000000000000000000009 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AboutView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
 		F1000000000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F1000000000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F1000000000000000000000D /* GutsafeIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GutsafeIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -63,13 +65,14 @@
 				F10000000000000000000001 /* Color+Theme.swift */,
 				F10000000000000000000002 /* Models.swift */,
 				F10000000000000000000003 /* APIClient.swift */,
-				F10000000000000000000006 /* Views/CameraScannerView.swift */,
-				F10000000000000000000007 /* Views/BarcodeScannerView.swift */,
-				F10000000000000000000008 /* Views/ProductResultView.swift */,
-				F10000000000000000000009 /* Views/AboutView.swift */,
-				F1000000000000000000000A /* Views/SettingsView.swift */,
+				F10000000000000000000006 /* CameraScannerView.swift */,
+				F10000000000000000000007 /* BarcodeScannerView.swift */,
+				F10000000000000000000008 /* ProductResultView.swift */,
+				F10000000000000000000009 /* AboutView.swift */,
+				F1000000000000000000000A /* SettingsView.swift */,
 				F1000000000000000000000B /* Assets.xcassets */,
 				F1000000000000000000000C /* Info.plist */,
+				EB097EC2F1829667AC85AB1E /* client.p12 */,
 			);
 			path = GutsafeIOS;
 			sourceTree = "<group>";
@@ -141,6 +144,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				E1000000000000000000000B /* Assets.xcassets in Resources */,
+				0484E024B4748C2B299C835C /* client.p12 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -156,11 +160,11 @@
 				E10000000000000000000003 /* APIClient.swift in Sources */,
 				E10000000000000000000004 /* ContentView.swift in Sources */,
 				E10000000000000000000005 /* GutsafeApp.swift in Sources */,
-				E10000000000000000000006 /* Views/CameraScannerView.swift in Sources */,
-				E10000000000000000000007 /* Views/BarcodeScannerView.swift in Sources */,
-				E10000000000000000000008 /* Views/ProductResultView.swift in Sources */,
-				E10000000000000000000009 /* Views/AboutView.swift in Sources */,
-				E1000000000000000000000A /* Views/SettingsView.swift in Sources */,
+				E10000000000000000000006 /* CameraScannerView.swift in Sources */,
+				E10000000000000000000007 /* BarcodeScannerView.swift in Sources */,
+				E10000000000000000000008 /* ProductResultView.swift in Sources */,
+				E10000000000000000000009 /* AboutView.swift in Sources */,
+				E1000000000000000000000A /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
